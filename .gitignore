@@ -424,3 +424,24 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Projeto Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+
+# Dados pessoais nunca vao para o repositorio
+minhas-guias-*.json
+*.ics
+
+# Arquivos locais: pastas e arquivos ocultos, anotacoes e previa
+.*
+!.gitignore
+!.github/
+!.nojekyll
+*.md
+!README.md
+previa/
